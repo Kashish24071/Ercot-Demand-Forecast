@@ -1,8 +1,8 @@
 {
-  "trained_at": "2026-12-06T20:44+00:00",
-  "mape": 0.0373,
-  "baseline_mape": 0.0676,
+  "trained_at": "2026-12-07T03:49+00:00",
+  "mape": 0.0375,
+  "baseline_mape": 0.0677,
   "test_days": 14,
-  "train_rows": 26761,
-  "data_through": "2026-12-06T20:00:00+00:00"
+  "train_rows": 26768,
+  "data_through": "2026-12-07T03:00:00+00:00"
 }
